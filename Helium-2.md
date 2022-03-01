@@ -14,7 +14,7 @@
 
 -Sixteen 8-bit integers(_int8x16, uint8x16_)
 
-##Predication register
+## Predication register
 - Let user selectively perform operations on lanes in a vector. 
 
 - The _predication mask_ specifies which lanes are processed.
