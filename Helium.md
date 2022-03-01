@@ -27,5 +27,13 @@
 -Includes both regular registers and vector registers.
 
 -Includes _loop prediction_ and _lane prediction_.
+
+#  Intrinsics targeted for DSP instruction: e.g:
+- vld2q, which loads blocks of data from memory and writes them to the destination register
+
+- vrmlsldavhaq, for the multiplication of complex numbers.
+
+
+
 # Reference Source
 -https:  developer.arm.com documentation 102102 0103
