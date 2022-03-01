@@ -1,12 +1,12 @@
 # What is Helium
 
--The M-Profile Vector Extension (MVE) for the Arm Cortex-M processor series
+- The M-Profile Vector Extension (MVE) for the Arm Cortex-M processor series
 
--Extension of the Armv8.1-M architecture
+- Extension of the Armv8.1-M architecture
 
--Delivers a significant performance increase for ML and DSP applications.
+- Delivers a significant performance increase for ML and DSP applications.
 
--Processing data with **_SIMD_**(Single-Instruction Multiple Data) methodology. e.g: adds **_four pairs of 32-bit values_** together
+- Processing data with **_SIMD_**(Single-Instruction Multiple Data) methodology. e.g: adds **_four pairs of 32-bit values_** together
 ![image](https://user-images.githubusercontent.com/74220592/156118917-3c291715-5a98-41b7-b8e5-6c76e906c416.png)
 
 
@@ -16,17 +16,17 @@
 
 
 # Helium Features
--Use _128-bit_ vectors(regisetr).
+- Use _128-bit_ vectors(regisetr).
 
--Reuse floating point registers.
+- Reuse floating point registers.
 
--Provide instructions to perform vector add and multiply.
+- Provide instructions to perform vector add and multiply.
 
--Includes _8 vector registers_.
+- Includes _8 vector registers_.
 
--Includes both regular registers and vector registers.
+- Includes both regular registers and vector registers.
 
--Includes _loop prediction_ and _lane prediction_.
+- Includes _loop prediction_ and _lane prediction_.
 
 #  Intrinsics targeted for DSP instruction: e.g:
 - vld2q, which loads blocks of data from memory and writes them to the destination register
